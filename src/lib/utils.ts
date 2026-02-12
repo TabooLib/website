@@ -4,10 +4,9 @@ import { cubicOut } from 'svelte/easing';
 import type { TransitionConfig } from 'svelte/transition';
 
 export async function fetchWithGithubAuth(url: string, options?: RequestInit) {
-	const token = import.meta.env.VITE_GITHUB_TOKEN;
-	if (token) {
+	if (import.meta.env.VITE_GITHUB_TOKEN) {
 		const headers = new Headers(options?.headers);
-		headers.set('Authorization', `Bearer ${token}`);
+		headers.set('Authorization', `Bearer ${import.meta.env.VITE_GITHUB_TOKEN}`);
 		const res = await fetch(url, {
 			...options,
 			headers,
