@@ -3,13 +3,21 @@ import { twMerge } from 'tailwind-merge';
 import { cubicOut } from 'svelte/easing';
 import type { TransitionConfig } from 'svelte/transition';
 
-export function fetchWithGithubAuth(url: string, options?: RequestInit) {
+export async function fetchWithGithubAuth(url: string, options?: RequestInit) {
+	if (import.meta.env.VITE_GITHUB_TOKEN) {
+		const headers = new Headers(options?.headers);
+		headers.set('Authorization', `Bearer ${import.meta.env.VITE_GITHUB_TOKEN}`);
+		const res = await fetch(url, {
+			...options,
+			headers,
+			cache: 'no-cache'
+		});
+		if (res.ok) {
+			return res;
+		}
+	}
 	return fetch(url, {
 		...options,
-		headers: {
-			...options?.headers,
-			Authorization: `Bearer ${import.meta.env.VITE_GITHUB_TOKEN}`
-		},
 		cache: 'no-cache'
 	});
 }

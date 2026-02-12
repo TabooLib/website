@@ -89,7 +89,7 @@ fun onJoin(e: PlayerJoinEvent) {
 
 <div
 	use:reveal={{ transition: 'fade' }}
-	class="relative from-gray-950 to-gray-900 py-24 sm:py-32 md:py-40"
+	class="relative overflow-hidden from-gray-950 to-gray-900 py-24 sm:py-32 md:py-40"
 >
 	<TaboolibIcon class="absolute inset-x-0 top-6 hidden h-[40rem] w-full lg:block" />
 	<div class="mx-auto flex max-w-7xl flex-col gap-16 px-4 sm:gap-y-24 sm:px-6 lg:px-8">
