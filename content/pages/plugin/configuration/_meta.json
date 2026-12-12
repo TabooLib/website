@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh-CN": "配置项目",
+    "en": "Gradle configuration"
+  },
+  "pages": [
+    {
+      "kind": "auto",
+      "sort": "order"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh-CN": "标准库",
+    "en": "Core runtime"
+  },
+  "pages": [
+    {
+      "kind": "auto",
+      "sort": "order"
+    }
+  ]
+}

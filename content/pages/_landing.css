@@ -1,0 +1,27 @@
+.taboolib-landing[data-docs-islands-landing] {
+  --landing-background: var(--docs-color-canvas);
+  --landing-inset: var(--docs-color-surface);
+  --landing-muted: var(--docs-color-muted);
+  --docs-landing-action: #2563eb;
+  --docs-landing-action-hover: #1d4ed8;
+  --docs-landing-preview: light-dark(
+    radial-gradient(ellipse at 18% 16%, #426ff1, #244bb5 53%, #192d62 100%),
+    radial-gradient(ellipse at 18% 16%, #274e9c, #1b2d51 55%, #171b24 100%)
+  );
+}
+
+.taboolib-landing .landing-desktop-frame,
+.taboolib-landing .landing-phone {
+  border-color: light-dark(#bac7df, #525252);
+  background-color: var(--docs-color-canvas);
+  box-shadow: 0 18px 38px #10101066;
+}
+
+.taboolib-landing .landing-phone::after {
+  background: var(--docs-color-control);
+}
+
+.taboolib-landing .landing-desktop-frame {
+  justify-self: end;
+  margin-inline-end: calc(-3% - var(--landing-desktop-gutter));
+}

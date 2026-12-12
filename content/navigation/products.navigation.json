@@ -1,0 +1,260 @@
+[
+  {
+    "kind": "group",
+    "id": "taboolib",
+    "role": "product",
+    "label": "TabooLib",
+    "children": [
+      {
+        "id": "getting-started",
+        "kind": "group",
+        "label": {
+          "zh-CN": "快速开始",
+          "en": "Getting started"
+        },
+        "children": [
+          {
+            "kind": "group",
+            "id": "first-plugin",
+            "label": {
+              "zh-CN": "创建第一个插件",
+              "en": "Create your first plugin"
+            },
+            "children": [
+              {
+                "title": {
+                  "zh-CN": "入门概览",
+                  "en": "Overview"
+                },
+                "kind": "document",
+                "ref": {
+                  "scope": "guide",
+                  "id": "get-started"
+                }
+              },
+              {
+                "title": {
+                  "zh-CN": "准备开发环境",
+                  "en": "Prepare your environment"
+                },
+                "kind": "document",
+                "ref": {
+                  "scope": "preparing",
+                  "id": "index"
+                }
+              },
+              {
+                "title": {
+                  "zh-CN": "创建项目",
+                  "en": "Create a project"
+                },
+                "kind": "document",
+                "ref": {
+                  "scope": "plugin",
+                  "id": "start"
+                }
+              },
+              {
+                "context": {
+                  "locale": "zh-CN",
+                  "version": null
+                },
+                "kind": "link",
+                "label": "配置 Gradle",
+                "href": "/plugin/configuration/settings/"
+              },
+              {
+                "context": {
+                  "locale": "en",
+                  "version": null
+                },
+                "kind": "link",
+                "label": "Configure Gradle",
+                "href": "/en/plugin/configuration/settings/"
+              },
+              {
+                "title": {
+                  "zh-CN": "配置 Gradle",
+                  "en": "Configure Gradle"
+                },
+                "kind": "document",
+                "ref": {
+                  "scope": "plugin/configuration",
+                  "id": "settings"
+                }
+              },
+              {
+                "title": {
+                  "zh-CN": "构建与发行",
+                  "en": "Build and distribute"
+                },
+                "kind": "document",
+                "ref": {
+                  "scope": "plugin",
+                  "id": "build"
+                }
+              }
+            ]
+          }
+        ],
+        "role": "section"
+      },
+      {
+        "title": {
+          "zh-CN": "插件开发",
+          "en": "Plugin development"
+        },
+        "children": [
+          {
+            "title": {
+              "zh-CN": "开发工具",
+              "en": "Development tools"
+            },
+            "exclude": [
+              "index"
+            ],
+            "children": [
+              {
+                "kind": "auto",
+                "sort": "order"
+              }
+            ],
+            "kind": "directory",
+            "path": "preparing"
+          },
+          {
+            "children": [
+              {
+                "kind": "auto",
+                "sort": "order"
+              }
+            ],
+            "kind": "directory",
+            "path": "plugin/dependencies"
+          },
+          {
+            "children": [
+              {
+                "kind": "auto",
+                "sort": "order"
+              }
+            ],
+            "kind": "directory",
+            "path": "plugin/rule"
+          }
+        ],
+        "kind": "directory",
+        "path": "plugin",
+        "role": "section",
+        "id": "plugin"
+      },
+      {
+        "title": {
+          "zh-CN": "模块参考",
+          "en": "Module reference"
+        },
+        "children": [
+          {
+            "kind": "directory",
+            "id": "catalog",
+            "path": "plugin/modules",
+            "title": {
+              "zh-CN": "模块清单",
+              "en": "Module catalog"
+            },
+            "index": "plugin/modules/index",
+            "children": [
+              {
+                "kind": "auto",
+                "sort": "order"
+              }
+            ]
+          }
+        ],
+        "kind": "directory",
+        "path": "plugin/modules",
+        "role": "section",
+        "id": "modules"
+      },
+      {
+        "title": {
+          "zh-CN": "版本迁移",
+          "en": "Versions and migrations"
+        },
+        "children": [
+          {
+            "title": {
+              "zh-CN": "版本说明",
+              "en": "Version information"
+            },
+            "children": [
+              {
+                "kind": "auto",
+                "sort": "order"
+              }
+            ],
+            "kind": "directory",
+            "path": "infomation"
+          },
+          {
+            "kind": "directory",
+            "id": "upgrade-guides",
+            "path": "migration",
+            "title": {
+              "zh-CN": "升级指南",
+              "en": "Upgrade guides"
+            },
+            "children": [
+              {
+                "kind": "auto",
+                "sort": "order"
+              },
+              {
+                "title": {
+                  "zh-CN": "仓库迁移",
+                  "en": "Repository migration"
+                },
+                "kind": "document",
+                "ref": {
+                  "scope": "guide",
+                  "id": "repo-migration"
+                }
+              }
+            ]
+          }
+        ],
+        "kind": "directory",
+        "path": "migration",
+        "role": "section",
+        "id": "migration"
+      },
+      {
+        "title": {
+          "zh-CN": "贡献",
+          "en": "Contributing"
+        },
+        "children": [
+          {
+            "kind": "directory",
+            "id": "development",
+            "path": "contributing",
+            "title": {
+              "zh-CN": "参与开发",
+              "en": "Development"
+            },
+            "children": [
+              {
+                "kind": "auto",
+                "sort": "order"
+              }
+            ]
+          }
+        ],
+        "kind": "directory",
+        "path": "contributing",
+        "role": "section",
+        "id": "contributing"
+      }
+    ]
+  }
+]

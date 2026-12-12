@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh-CN": "准备工作",
+    "en": "Development tools"
+  },
+  "pages": [
+    {
+      "kind": "auto",
+      "sort": "order"
+    }
+  ]
+}

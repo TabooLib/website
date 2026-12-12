@@ -1,0 +1,105 @@
+.outline-actions .back-to-top[data-docs-scroll-top-action][data-docs-scroll-to-top="auto"]:not([data-visible]) {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .outline-actions .back-to-top[data-docs-scroll-top-action][data-docs-scroll-to-top="auto"] {
+    transition:
+      opacity 280ms ease-in-out,
+      display 280ms allow-discrete;
+  }
+
+  .islands-compact-outline .outline-actions .back-to-top[data-docs-scroll-top-action][data-docs-scroll-to-top="auto"] {
+    transition:
+      opacity 280ms ease-in-out,
+      block-size 240ms var(--islands-ease-out),
+      padding-block 240ms var(--islands-ease-out),
+      display 280ms allow-discrete;
+  }
+
+  @starting-style {
+    .outline-actions .back-to-top[data-docs-scroll-top-action][data-docs-scroll-to-top="auto"][data-visible] {
+      opacity: 0;
+    }
+
+    .islands-compact-outline .outline-actions .back-to-top[data-docs-scroll-top-action][data-docs-scroll-to-top="auto"][data-visible] {
+      block-size: 0;
+      padding-block: 0;
+    }
+  }
+}
+
+.bar > .taboolib-brand ~ :is(.brand, .docs-product-brand, .docs-mobile-brand),
+.docs-mobile-switchers > .docs-product-brand {
+  display: none;
+}
+
+[data-docs-edition-picker] {
+  position: relative;
+}
+
+[data-docs-edition-picker][open] > .docs-control-menu--dimension {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: calc(100% + 4px);
+  inset-inline: 0;
+  display: grid;
+  gap: 2px;
+  padding: 5px;
+  border-radius: var(--docs-popup-item-radius, 8px);
+  background: var(--docs-color-canvas);
+  box-shadow: var(--docs-popup-shadow);
+}
+
+[data-docs-edition-picker] > .docs-control-menu--dimension > :is(a, [aria-disabled="true"]) {
+  display: flex;
+  align-items: center;
+  min-block-size: 31px;
+  padding-inline: 8px;
+  color: inherit;
+}
+
+[data-docs-edition-picker] [aria-disabled="true"] {
+  opacity: 0.55;
+}
+
+.bar .docs-header-dimensions
+  .docs-header-preferences[data-docs-nav]:has([data-docs-edition-picker][open]:not([hidden])) {
+  overflow: visible;
+}
+
+/* The outgoing page can still report its locked edition while the selected page loads. */
+:is(.docs-header-dimensions, .docs-mobile-switchers) [data-docs-kind="edition"] > [role="status"] {
+  display: none;
+}
+
+.sidebar, [data-docs-toc] {
+  --taboolib-current-bg: color-mix(in srgb, var(--docs-color-accent) 10%, transparent);
+}
+
+.layout .sidebar :is(.nav-group, .docs-sidebar-sections, .docs-mobile-sections) a:is([aria-current="page"], [aria-current="true"]) {
+  --islands-outline-hover: var(--taboolib-current-bg);
+  background: var(--taboolib-current-bg);
+  border-radius: var(--islands-control-radius);
+}
+
+[data-docs-toc] :is(.islands-outline-range, a[aria-current]:not([aria-current="false"]), a[data-viewport-active]) {
+  --islands-outline-hover: linear-gradient(
+    var(--islands-outline-direction, to right),
+    var(--taboolib-current-bg),
+    transparent
+  );
+}
+
+/* Islands resets active and hovered link text to --fg, including during TOC scrolling. */
+:is(.sidebar, .nav-mobile, [data-docs-toc]) a:is([aria-current]:not([aria-current="false"]), [data-viewport-active]) {
+  --fg: var(--docs-color-accent);
+  color: var(--docs-color-accent) !important;
+}
+
+html:root[data-docs-islands-site] {
+  --islands-block: var(--docs-color-surface);
+  --docs-code-background: var(--docs-color-surface);
+  --docs-code-header: var(--docs-color-surface);
+  --docs-code-border: var(--docs-color-surface);
+}

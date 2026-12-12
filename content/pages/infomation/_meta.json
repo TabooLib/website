@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh-CN": "版本",
+    "en": "Version information"
+  },
+  "pages": [
+    {
+      "kind": "auto",
+      "sort": "order"
+    }
+  ]
+}

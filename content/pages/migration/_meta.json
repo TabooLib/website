@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh-CN": "版本升级❗️",
+    "en": "Upgrade guides"
+  },
+  "pages": [
+    {
+      "kind": "auto",
+      "sort": "order"
+    }
+  ]
+}

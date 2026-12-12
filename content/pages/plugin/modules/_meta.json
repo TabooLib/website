@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh-CN": "模块列表",
+    "en": "Module catalog"
+  },
+  "pages": [
+    {
+      "kind": "auto",
+      "sort": "order"
+    }
+  ]
+}

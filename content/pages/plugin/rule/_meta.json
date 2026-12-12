@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh-CN": "开发约定",
+    "en": "Development conventions"
+  },
+  "pages": [
+    {
+      "kind": "auto",
+      "sort": "order"
+    }
+  ]
+}
