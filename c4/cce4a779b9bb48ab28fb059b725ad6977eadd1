@@ -1,0 +1,125 @@
+content/navigation/products.navigation.json
+  s_92777d87db4e5f::t_0951c12d75ebef 1-260
+content/pages/_meta.json
+  s_92777d87db4e5f::t_58a95e8974a489 2-6
+content/pages/contributing/codestyle.md
+  s_92777d87db4e5f::t_0634a608e64137 1-76
+content/pages/contributing/localtest.md
+  s_92777d87db4e5f::t_7b497634c3d35b 1-59
+content/pages/get-started.md
+  s_92777d87db4e5f::t_4cc5e06055c1fd 1-37
+content/pages/infomation/legacy.md
+  s_92777d87db4e5f::t_411d89a2cab97c 1-4,6,8-15,17-30
+content/pages/infomation/relation.md
+  s_92777d87db4e5f::t_eebe8c796d2f22 1-13
+content/pages/infomation/versioning.md
+  s_92777d87db4e5f::t_846e8a2d2af286 1-48
+content/pages/migration/migration-6-0-to-6-1.md
+  s_92777d87db4e5f::t_fb815b1359b781 1-121
+content/pages/migration/migration-6-1-to-6-2.md
+  s_92777d87db4e5f::t_55f95f8996d6b2 1-203
+content/pages/migration/migration-6-2-to-6-3.md
+  s_92777d87db4e5f::t_57896f947cf535 1-109
+content/pages/plugin/@locale=en/start.md
+  s_92777d87db4e5f::t_948d33312a5ab8 1-35
+content/pages/plugin/build.md
+  s_92777d87db4e5f::t_b6bdc5ade77b10 1-32
+content/pages/plugin/configuration/@version=6.0/settings.md
+  s_92777d87db4e5f::t_c345061cb80adf 1-255
+content/pages/plugin/configuration/@version=6.1/settings.md
+  s_92777d87db4e5f::t_08f9269a0ebbf3 1-268
+content/pages/plugin/configuration/@version=6.2/settings.md
+  s_92777d87db4e5f::t_1050bd108beb99 1-268
+content/pages/plugin/configuration/@version=6.3/settings.md
+  s_92777d87db4e5f::t_26cfd254e009a3 1-40
+content/pages/plugin/dependencies/library-for-kotlin.md
+  s_92777d87db4e5f::t_18b83c0d1f08d1 1-83
+content/pages/plugin/dependencies/library.md
+  s_92777d87db4e5f::t_74f3f103d6970e 1-49
+content/pages/plugin/dependencies/server.md
+  s_92777d87db4e5f::t_ff982b1cd1fda9 1-131
+content/pages/plugin/modules/common-legacy-api/index.md
+  s_92777d87db4e5f::t_329c8d65d5bd1b 1-146
+content/pages/plugin/modules/common-platform-api/index.md
+  s_92777d87db4e5f::t_e2e6cd6e90bd75 1,3
+content/pages/plugin/modules/common-reflex/index.md
+  s_92777d87db4e5f::t_48c7ff420c06b0 1-3
+content/pages/plugin/modules/common-utils/index.md
+  s_92777d87db4e5f::t_621a16ec7c536b 1,3
+content/pages/plugin/modules/common/common/class-appender.md
+  s_92777d87db4e5f::t_c86227280aa6cc 1-101
+content/pages/plugin/modules/common/common/isolated-class-loader.md
+  s_92777d87db4e5f::t_efd5b24de1dca6 1-164
+content/pages/plugin/modules/common/common/lifecycle.md
+  s_92777d87db4e5f::t_81b7d832024b10 1-101
+content/pages/plugin/modules/common/common/primitive-io.md
+  s_92777d87db4e5f::t_eb9635597a6ab2 1-174
+content/pages/plugin/modules/common/common/primitive-loader.md
+  s_92777d87db4e5f::t_f31c3509235214 1-135
+content/pages/plugin/modules/common/index.md
+  s_92777d87db4e5f::t_ccb30053cfb622 1-245
+content/pages/plugin/modules/data-conversion.md
+  s_92777d87db4e5f::t_d4831a70cce2fc 1-190
+content/pages/plugin/modules/game-tools.md
+  s_92777d87db4e5f::t_8e5b35d00014c7 1-441
+content/pages/plugin/modules/index.md
+  s_92777d87db4e5f::t_4e14c3572d81f1 1-354
+content/pages/plugin/modules/time-tools.md
+  s_92777d87db4e5f::t_b2756e955a7a70 1-349
+content/pages/plugin/rule/code.md
+  s_92777d87db4e5f::t_59ce775ded291b 1-52
+content/pages/plugin/rule/identifier.md
+  s_92777d87db4e5f::t_ca5ca5fb3fb392 1-19
+content/pages/plugin/rule/obf.md
+  s_92777d87db4e5f::t_8e651d4201d3db 1-3,5,7,9,11-22
+content/pages/plugin/rule/version.md
+  s_92777d87db4e5f::t_9ba8c575722c70 1-63
+content/pages/plugin/start.md
+  s_92777d87db4e5f::t_232a24a5e4c8de 1-3,5,7,9-53
+content/pages/preparing/git.md
+  s_92777d87db4e5f::t_bf4ef7e2480778 1-116,118-128
+content/pages/preparing/gradle.md
+  s_92777d87db4e5f::t_7adfbbae312f3c 1-199
+content/pages/preparing/ide.md
+  s_92777d87db4e5f::t_c28906bf331787 1-14
+content/pages/preparing/index.md
+  s_92777d87db4e5f::t_f879dca0ca7427 1-13
+content/pages/preparing/jdk.md
+  s_92777d87db4e5f::t_b4108c1aecf1ec 1-26
+content/pages/preparing/vsc.md
+  s_92777d87db4e5f::t_5ddc22eb64440a 1-13
+content/pages/repo-migration.md
+  s_92777d87db4e5f::t_de6bfe84c8c90b 1-60
+docs.config.ts
+  s_92777d87db4e5f::t_7ca051c2eed38a 1-2,5-54
+site/labels/en.json
+  s_92777d87db4e5f::t_61ac887b53b994 1-3
+site/styles.d.ts
+  s_92777d87db4e5f::t_85bb00dddd93eb 1
+site/labels/zh-CN.json
+  s_188e189ca6f1fb::t_4abb9aa1868317 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c4cce4a779b9bb48ab28fb059b725ad6977eadd1",
+  "prompts": {},
+  "sessions": {
+    "s_188e189ca6f1fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26504-6c6b-7541-9112-a0a7f113ce83",
+        "model": "unknown"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    },
+    "s_92777d87db4e5f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a264e2-cbea-77f2-b827-d5d23c05d0e8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    }
+  }
+}
