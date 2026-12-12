@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh-CN": "依赖文件",
+    "en": "Dependencies"
+  },
+  "pages": [
+    {
+      "kind": "auto",
+      "sort": "order"
+    }
+  ]
+}

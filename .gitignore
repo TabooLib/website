@@ -1,13 +1,7 @@
+node_modules/
+dist/
+.docs-sdk/
 .DS_Store
-node_modules
-/build
-/.svelte-kit
-/package
-/.idea
 .env
 .env.*
-!.env.example
-.vercel
-.output
-vite.config.js.timestamp-*
-vite.config.ts.timestamp-*
+.vercel/

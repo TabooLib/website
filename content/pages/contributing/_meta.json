@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh-CN": "本地测试",
+    "en": "Local development"
+  },
+  "pages": [
+    {
+      "kind": "auto",
+      "sort": "order"
+    }
+  ]
+}

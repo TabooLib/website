@@ -1,0 +1,12 @@
+{
+  "title": {
+    "zh-CN": "创造插件",
+    "en": "Plugin development"
+  },
+  "pages": [
+    {
+      "kind": "auto",
+      "sort": "order"
+    }
+  ]
+}
